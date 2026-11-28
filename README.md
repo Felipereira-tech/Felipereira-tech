@@ -10,7 +10,7 @@
 Sou um Profissional de Tecnologia da Informação em formação, apaixonado por segurança, infraestrutura e pela criação de soluções inovadoras. Meu objetivo é consolidar uma carreira sólida na área de TI, garantindo sistemas seguros, testados e de alta usabilidade.
 
 - 🏛️ **Atualmente:** Atuo no Departamento de Informática do **Ministério Público do Estado do Pará (MPPA)**, com foco específico na área de Redes e Monitoramento.
-- 🎓 **Formação:** Cursando o 8º período de **Ciência da Computação**.
+- 🎓 **Formação:** Bacharel em **Ciência da Computação**.
 - 💡 **Interesses:** Cibersegurança, Infraestrutura de Redes,segurança da informação  e Desenvolvimento de Software.
 - 🚀 **Busco:** Aprimoramento contínuo de sistemas e infraestruturas, aplicando boas práticas de segurança e monitoramento.
 
