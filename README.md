@@ -21,8 +21,8 @@ Profissional de Tecnologia da Informação em formação, com atuação prática
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <h3>📡 Conect@ NOC</h3>
-      <p><b>Gestão de Chamados & Infraestrutura</b></p>
+      <h3>📡 Conect@ </h3>
+      <p><b>Gestão de Controle e abertura de chamados</b></p>
       <p>Sistema web full-stack desenvolvido para controle, abertura e monitoramento de incidentes técnicos, localidades e prestadores no NOC.</p>
       <p>
         <code>React</code> <code>Python</code> <code>Flask</code> <code>PostgreSQL</code>
